@@ -55,6 +55,18 @@ Supporting project documentation and screenshots are included in the repository.
 - Project Duration: November 04, 2025 – June 03, 2026
 
 ---
+## 📸 Project Output Screenshots
+
+The following screenshots demonstrate the application running and displaying bone classification outputs.
+
+### 1. Hand Classification
+![Hand Classification](./screenshots/hand-classification.webp.jpeg)
+
+### 2. Head Classification
+![Head Classification](./screenshots/head-classification.webp.jpeg)
+
+### 3. Chest Classification
+![Chest Classification](./screenshots/chest-classification.webp.jpeg)
 
 ## ⭐ Project Repository
 
